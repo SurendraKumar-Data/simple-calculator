@@ -1,0 +1,9 @@
+# Simple Calculator Program
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+print("Addition (10 + 5):", add(10, 5))
+print("Subtraction (10 - 5):", subtract(10, 5))
